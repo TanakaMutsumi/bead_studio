@@ -6,7 +6,7 @@
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![platform](https://img.shields.io/badge/platform-Android%20%C2%B7%20Web-green.svg)](#)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![license](https://img.shields.io/badge/license-AGPL%20v3-blue.svg)](./LICENSE)
 
 </div>
 
@@ -124,4 +124,4 @@ Windows 全新机器从零搭建环境的详细步骤见
 
 ## 许可证
 
-[MIT](./LICENSE) © 2026 田中带咸
+[AGPL-3.0](./LICENSE) © 2026 田中带咸（在此之前的发布版本以 MIT 提供）
